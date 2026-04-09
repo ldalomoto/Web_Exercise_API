@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practica Clase</title>
+</head>
+
+<body>
+
+    <header>
+        <H1>INICIAR SESION</H1>
+
+    </header>
+    <main>
+        <h5>USUARIO</h5>
+        <input type="text" placeholder="Usuario" id="user">
+        <h5>CONTRASEÑA</h5>
+        <input type="password" placeholder="Contraseña" id="password">
+        <button id="iniciar">INICIAR SESION</button>
+    </main>
+    <footer></footer>
+
+    <script>
+        const button = document.getElementById("iniciar");
+        button.addEventListener("click", function () {
+            const username = document.getElementById("user").value;
+            const password = document.getElementById("password").value;
+
+            if (username === "admin" && password === "admin") {
+                alert("Inicio de sesión exitoso");
+                window.location.href = "informacion.html";
+            } else {
+                alert("Usuario o contraseña incorrectos");
+            }
+        });
+    </script>
+
+</body>
+
+</html>
